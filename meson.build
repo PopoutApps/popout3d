@@ -1,5 +1,5 @@
 project('popout3d',
-  version: '1.6.49',
+  version: '1.7.00',
   meson_version: '>= 1.8.5'
 )
 # SPDX-License-Identifier: GPL-3.0-or-later
@@ -16,6 +16,7 @@ install_data('popout3d.py', rename: 'popout3d', install_dir: bindir, install_mod
 # Data files
 # -----------------------------
 install_data('blank.png', install_dir: pkgdatadir)
+install_data('diagram.png', install_dir: pkgdatadir)
 
 # Icons
 install_data('popout3d64x64.png', rename: 'com.github.PopoutApps.popout3d.png', install_dir: join_paths(datadir, 'icons', 'hicolor', '64x64', 'apps'))

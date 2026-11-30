@@ -6,8 +6,19 @@
   <project_license>GPL-3.0-or-later</project_license>  
   <name>Popout3D</name>
   <summary>Creates 3D images from photographs taken with a phone or camera</summary>
-  <developer_name>PopoutApps</developer_name>
+  <developer>
+    <name>PopoutApps</name>
+  </developer>
   <content_rating type="oars-1.0" />
+  
+  <supports>
+    <control>keyboard</control>
+    <control>pointing</control>
+  </supports>
+
+  <requires>
+    <display_length compare="ge">768</display_length>
+  </requires>
   
   <branding>
   <color type="primary" scheme_preference="light">#00ffff</color>
@@ -17,19 +28,22 @@
   
   
   <releases>
-    <release date="2026-07-01" version="1.6.49">
+    <release date="2026-11-30" version="1.7.00">
       <description>
         <p>
-        	Change to using OpenCV for image processing.
-					French and Spanish localisation. 
+				  Improved image alignnment.
+					Image creation process made more user-friendly.
+					Option to retain aligned 2D images.
+          Images can be viewed fullscreen.
+          Better information about errors.
         </p>
       </description>
     </release> 
   </releases>
   <description>
     <p>
-    ~Take 2D images with an ordinary camera or a phone and the software will align them accurately then create a 3D image from them.
-    ~Choose the 3D image format from anaglyph, side-by-side and crossover. 
+    Take 2D images with an ordinary camera or a phone and the software will align them accurately then create a 3D image from them.
+    Choose the 3D image format from anaglyph, side-by-side and crossover. 
     </p>
   </description> 
   <launchable type="desktop-id">com.github.PopoutApps.popout3d.desktop</launchable>
