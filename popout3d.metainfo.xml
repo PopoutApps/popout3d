@@ -27,17 +27,16 @@
   <color type="primary" scheme_preference="dark">#ff0000</color>
 	</branding>
   <translation type="gettext">popout3d</translation>
-  
-  
+	
   <releases>
     <release date="2026-11-30" version="1.7.00">
       <description>
         <p>
-				  Improved image alignnment.
-					Image creation process made more user-friendly.
-					Option to retain aligned 2D images.
-          Images can be viewed fullscreen.
-          Better information about errors.
+		Improved image alignnment.
+		Image creation process made more user-friendly.
+		Option to retain aligned 2D images.
+        Images can be viewed fullscreen.
+        Better information about errors.
         </p>
       </description>
     </release> 
