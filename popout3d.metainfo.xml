@@ -6,9 +6,11 @@
   <project_license>GPL-3.0-or-later</project_license>  
   <name>Popout3D</name>
   <summary>Creates 3D images from photographs taken with a phone or camera</summary>
-  <developer>
+
+  <developer id="io.github.popoutapps">
     <name>PopoutApps</name>
   </developer>
+
   <content_rating type="oars-1.0" />
   
   <supports>
