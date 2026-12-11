@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<component type="desktop-application">
+  <id>com.github.PopoutApps.popout3d</id>
+  <metadata_license>FTL</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>  
+  <name>Popout3D</name>
+  <summary>Creates 3D images from photographs taken with a phone or camera</summary>
+
+  <content_rating type="oars-1.0" />
+  <developer id="https://popout3d.proboards.com/"> 
+    <name>PopoutApps</name>
+  </developer>
+  <supports>
+    <control>keyboard</control>
+    <control>pointing</control>
+  </supports>
+
+  <requires>
+    <display_length compare="ge">768</display_length>
+  </requires>
+  
+  <branding>
+  <color type="primary" scheme_preference="light">#00ffff</color>
+  <color type="primary" scheme_preference="dark">#ff0000</color>
+  </branding>
+  <translation type="gettext">popout3d</translation>
+  
+  <releases>
+    <release date="2026-12-11" version="1.7.01">
+      <description>
+        <p>
+          Images can be viewed fullscreen.
+          Information about unsuitable photos.
+          Improved 2D image alignnment.
+          3D image creation process is clearer.
+          Queue mode shows 2D pairs.
+          Fixed rotation of portrait photos and other bugs
+        </p>
+      </description>
+    </release> 
+  </releases>
+  <description>
+    <p>
+    Take 2D images with an ordinary camera or a phone and the software will align them accurately then create a 3D image from them.
+    Choose the 3D image format from anaglyph, side-by-side and crossover. 
+    </p>
+  </description> 
+  <launchable type="desktop-id">com.github.PopoutApps.popout3d.desktop</launchable>
+  <screenshots>
+    <screenshot type="default">
+      <image>https://raw.githubusercontent.com/PopoutApps/popout3d/main/screenshot0.png</image>
+      <caption>Selection mode - Triptych, Anaglyph</caption>
+    </screenshot>
+
+    <screenshot>
+      <image>https://raw.githubusercontent.com/PopoutApps/popout3d/main/screenshot1.png</image>
+      <caption>Fullscreen - 3D, Anaglyph</caption>
+    </screenshot>        
+
+    <screenshot>
+      <image>https://raw.githubusercontent.com/PopoutApps/popout3d/main/screenshot2.png</image>
+      <caption>Fullscreen - 3D, Anaglyph</caption>
+    </screenshot>
+
+    <screenshot>
+      <image>https://raw.githubusercontent.com/PopoutApps/popout3d/main/screenshot3.png</image>
+      <caption>Selection mode - 3D, Anaglyph</caption>
+    </screenshot>
+    
+    <screenshot>
+      <image>https://raw.githubusercontent.com/PopoutApps/popout3d/main/screenshot4.png</image>
+      <caption>Selection mode - Triptych, Side-by-side</caption>
+    </screenshot>
+    
+    <screenshot>
+      <image>https://raw.githubusercontent.com/PopoutApps/popout3d/main/screenshot5.png</image>
+      <caption>Queue mode - 2D Pair</caption>
+    </screenshot>
+    
+    <screenshot>
+      <image>https://raw.githubusercontent.com/PopoutApps/popout3d/main/screenshot6.png</image>
+      <caption>Create mode - 3D, Anaglyph</caption>
+    </screenshot>   
+  </screenshots>
+  <url type="homepage">https://popout3d.proboards.com/</url>
+  <url type="vcs-browser">https://github.com/PopoutApps/popout3d</url>
+  <keywords>
+    <keyword>3d photo editor</keyword>
+    <keyword>image to 3d converter</keyword>
+    <keyword>photo stereo viewer</keyword>
+    <keyword>3d image creation</keyword>
+    <keyword>camera 3d conversion</keyword>
+  </keywords>
+  </component>  
