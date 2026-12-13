@@ -1433,7 +1433,6 @@ def on_activate(app):
   # make most options (in)sensitive
   def deleteOptions():
     if len(viewlist) > 0 and viewind > -1:
-      print(viewlist[viewind][2], mode)
       if viewlist[viewind][2] == '3D' and mode in ('Selection', 'Finished'):
         GbuttonDelete.set_sensitive(True)  
       else:
